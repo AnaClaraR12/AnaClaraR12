@@ -88,7 +88,9 @@ Acredito que a tecnologia ganha força quando o conhecimento é compartilhado.
 Fico feliz em trocar ideias sobre dados, IA e tecnologia.
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge)](https://www.linkedin.com/in/ana-clara-rolim-de-azevedo-450789334/)
-[![E-mail](https://img.shields.io/badge/E--mail-Escrever-8A2BE2?style=for-the-badge)](mailto:anaclaraazevedo0412@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-Escrever-8A2BE2?style=for-the-badge)](https://mail.google.com/mail/?view=cm&fs=1&to=anaclaraazevedo0412@gmail.com)
+
+📧 `anaclaraazevedo0412@gmail.com`
  
 ---
  
