@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Olá, eu sou a Ana Clara Azevedo!
+# 👩🏻‍💻 Olá, sou a Ana Clara Azevedo!
  
 ### Ciência de Dados | Machine Learning | IA Generativa
  
